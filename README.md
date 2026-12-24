@@ -1,16 +1,32 @@
-## Hi there 👋
+# Good morning, I'm FormidableCaribou42 👋
 
-<!--
-**FormidableCaribou42/FormidableCaribou42** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Open source believer. Data analyst.
 
-Here are some ideas to get you started:
+I'm a data analyst. Code. Coffee. Repeat. Writing from New Haven, CT, USA.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Daily drivers
+
+- PHP, Python & Flask, C & Linux, Python, Julia
+
+## What I'm up to
+
+- 🧪 Exploring CSS
+- 🔨 Building my dotfiles
+
+## About me
+
+- 💬 Ask me about web performance
+- 🌱 Learning Finnish and Danish
+
+## When I'm not coding
+
+- Loves notebooks and birdwatching
+- A firm believer in good documentation
+
+## Languages
+
+- Native Catalan, fluent Hindi
+
+## Off the clock
+
+- ⚡ I think naming things is the hard part.
